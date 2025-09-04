@@ -4,6 +4,8 @@ body {
     font-family: "Lato", sans-serif;
     color: white;
     background: linear-gradient(#023047,#219ebc);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 
@@ -29,5 +31,6 @@ img {
 
 #logo:hover{
    transform: scale(1.5);
+
 
 }
